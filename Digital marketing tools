@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A–Z Digital Marketing Tools</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background:#f7f7f7; }
+    header { background:#0f172a; color:#fff; padding:20px; text-align:center; }
+    section { padding:20px; }
+    .category { background:#fff; margin-bottom:20px; padding:15px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.08); }
+    h2 { color:#0f172a; }
+    ul { columns:2; -webkit-columns:2; -moz-columns:2; }
+    li { margin:6px 0; }
+    footer { text-align:center; padding:15px; background:#e5e7eb; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>A–Z Digital Marketing Tools</h1>
+  <p>One-stop hub for all essential digital marketing tools</p>
+</header><section>
+  <div class="category">
+    <h2>🔍 SEO Tools</h2>
+    <ul>
+      <li><a href="https://ahrefs.com" target="_blank">Ahrefs</a></li><li><a href="https://www.semrush.com" target="_blank">SEMrush</a></li><li><a href="https://neilpatel.com/ubersuggest/" target="_blank">Ubersuggest</a></li><li><a href="https://search.google.com/search-console" target="_blank">Google Search Console</a></li><li><a href="https://moz.com" target="_blank">Moz</a></li><li><a href="https://www.screamingfrog.co.uk/seo-spider/" target="_blank">Screaming Frog</a></li><li><a href="https://ads.google.com/home/tools/keyword-planner/" target="_blank">Keyword Planner</a></li><li><a href="https://answerthepublic.com" target="_blank">AnswerThePublic</a></li>
+    </ul>
+  </div>  <div class="category">
+    <h2>📢 Social Media Marketing</h2>
+    <ul>
+      <li><a href="https://www.hootsuite.com" target="_blank">Hootsuite</a></li><li><a href="https://buffer.com" target="_blank">Buffer</a></li><li><a href="https://business.facebook.com" target="_blank">Meta Business Suite</a></li><li><a href="https://sproutsocial.com" target="_blank">Sprout Social</a></li><li><a href="https://later.com" target="_blank">Later</a></li><li><a href="https://socialbee.com" target="_blank">SocialBee</a></li><li><a href="https://www.canva.com" target="_blank">Canva</a></li><li><a href="https://invideo.io" target="_blank">InVideo</a></li>
+    </ul>
+  </div>  <div class="category">
+    <h2>✉️ Email Marketing</h2>
+    <ul>
+      <li><a href="https://mailchimp.com" target="_blank">Mailchimp</a></li><li><a href="https://www.brevo.com" target="_blank">Brevo (Sendinblue)</a></li><li><a href="https://convertkit.com" target="_blank">ConvertKit</a></li><li><a href="https://www.mailerlite.com" target="_blank">MailerLite</a></li><li><a href="https://www.activecampaign.com" target="_blank">ActiveCampaign</a></li><li><a href="https://www.hubspot.com/products/email-marketing" target="_blank">HubSpot Email</a></li>
+    </ul>
+  </div>  <div class="category">
+    <h2>📊 Analytics & Tracking</h2>
+    <ul>
+      <li><a href="https://analytics.google.com" target="_blank">Google Analytics</a></li><li><a href="https://tagmanager.google.com" target="_blank">Google Tag Manager</a></li><li><a href="https://www.hotjar.com" target="_blank">Hotjar</a></li><li><a href="https://www.crazyegg.com" target="_blank">Crazy Egg</a></li><li><a href="https://mixpanel.com" target="_blank">Mixpanel</a></li><li><a href="https://heap.io" target="_blank">Heap</a></li>
+    </ul>
+  </div>  <div class="category">
+    <h2>🎨 Design & Creatives</h2>
+    <ul>
+      <li><a href="https://www.canva.com" target="_blank">Canva</a></li><li><a href="https://www.adobe.com/express/" target="_blank">Adobe Express</a></li><li><a href="https://www.figma.com" target="_blank">Figma</a></li><li><a href="https://piktochart.com" target="_blank">Piktochart</a></li><li><a href="https://create.vista.com" target="_blank">VistaCreate</a></li>
+    </ul>
+  </div>  <div class="category">
+    <h2>🛒 Ads & PPC</h2>
+    <ul>
+      <li><a href="https://ads.google.com" target="_blank">Google Ads</a></li><li><a href="https://www.facebook.com/business/tools/ads-manager" target="_blank">Facebook Ads Manager</a></li><li><a href="https://www.linkedin.com/ads/" target="_blank">LinkedIn Ads</a></li><li><a href="https://ads.microsoft.com" target="_blank">Microsoft Ads</a></li><li><a href="https://adespresso.com" target="_blank">AdEspresso</a></li>
+    </ul>
+  </div>  <div class="category">
+    <h2>🧠 AI & Automation</h2>
+    <ul>
+      <li><a href="https://chat.openai.com" target="_blank">ChatGPT</a></li><li><a href="https://www.jasper.ai" target="_blank">Jasper AI</a></li><li><a href="https://zapier.com" target="_blank">Zapier</a></li><li><a href="https://pictory.ai" target="_blank">Pictory</a></li><li><a href="https://www.copy.ai" target="_blank">Copy.ai</a></li><li><a href="https://surferseo.com" target="_blank">Surfer SEO</a></li>
+    </ul>
+  </div>  <div class="category">
+    <h2>🧩 CRM & Lead Management</h2>
+    <ul>
+      <li><a href="https://www.hubspot.com/products/crm" target="_blank">HubSpot CRM</a></li><li><a href="https://www.zoho.com/crm/" target="_blank">Zoho CRM</a></li><li><a href="https://www.freshworks.com/crm/sales/" target="_blank">Freshsales</a></li><li><a href="https://www.salesforce.com" target="_blank">Salesforce</a></li><li><a href="https://www.pipedrive.com" target="_blank">Pipedrive</a></li>
+    </ul>
+  </div>
+</section><footer>
+  <p>© 2026 Digital Marketing Tools Hub | Easy • Free • Powerful</p>
+</footer>
+</body>
+</html>
